@@ -52,11 +52,19 @@ export function FeatureCardsSection() {
     [prefersReducedMotion],
   );
   const leftCardVariants = useMemo(
-    () => createSlideInX({ shouldReduceMotion: prefersReducedMotion, from: "left" }),
+    () =>
+      createSlideInX({
+        shouldReduceMotion: prefersReducedMotion,
+        from: "left",
+      }),
     [prefersReducedMotion],
   );
   const rightCardVariants = useMemo(
-    () => createSlideInX({ shouldReduceMotion: prefersReducedMotion, from: "right" }),
+    () =>
+      createSlideInX({
+        shouldReduceMotion: prefersReducedMotion,
+        from: "right",
+      }),
     [prefersReducedMotion],
   );
 
